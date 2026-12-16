@@ -1,8 +1,18 @@
 # DAV Receptionist kiosk
 
+> **Taken down on 17/12/2026.** https://dav-daitech.github.io/avatar-kiosk/ now shows a static "it has ended" page. The page loads no avatar and no SDK, and it calls no server, so it cannot start a LiveAvatar session or use credits. The old iframe page (`legacy-embed.html`), the SDK (`vendor/`), the idle photo and the voice test were removed too.
+>
+> The token server in `server/` is still deployed on Vercel; nothing on the site calls it any more.
+>
+> The kiosk as it ran at the event is commit `5149354`, and the rest of this README describes that version. To bring it back:
+>
+> ```bash
+> git checkout 5149354 -- index.html legacy-embed.html vendor tools assets/avatar-idle.jpg
+> ```
+
 An AI receptionist for the lobby screen, built on [LiveAvatar](https://app.liveavatar.com) (HeyGen). Open the link and it works: the DAV avatar is built in, so no embed link needs pasting.
 
-Live: https://dav-daitech.github.io/avatar-kiosk/
+Links while it ran (they all show the "ended" page now):
 
 - **Vertical (full body):** https://dav-daitech.github.io/avatar-kiosk/?layout=vertical
 - **Horizontal (16:9):** https://dav-daitech.github.io/avatar-kiosk/?layout=horizontal
